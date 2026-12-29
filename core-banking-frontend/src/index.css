@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-app-bg: #f5f7fb;
+  --color-card: #ffffff;
+  --color-border: #e7eaf3;
+  --color-navy: #0f1b3d;
+  --color-navy-light: #1b2a56;
+  --color-primary: #2f6fed;
+  --color-primary-dark: #2158c9;
+  --color-success: #16a34a;
+  --color-success-bg: #dcfce7;
+  --color-warning: #d97706;
+  --color-warning-bg: #fef3c7;
+  --color-danger: #dc2626;
+  --color-danger-bg: #fee2e2;
+  --color-info: #2563eb;
+  --color-info-bg: #dbeafe;
+  --color-text: #101828;
+  --color-text-muted: #667085;
+
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--color-app-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+/* Base card used everywhere: KPI tiles, panels, table wrappers, forms */
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+/* Input used across every form */
+.field {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  border-radius: 0.625rem;
+  transition: all 0.15s ease;
+}
+.field::placeholder { color: #9AA4B2; }
+.field:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(47, 111, 237, 0.12);
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 0.625rem;
+  transition: background 0.15s ease;
+}
+.btn-primary:hover:not(:disabled) { background: var(--color-primary-dark); }
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-outline {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  border-radius: 0.625rem;
+  transition: all 0.15s ease;
+}
+.btn-outline:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+.btn-outline-active {
+  background: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  color: #fff;
+  border-radius: 0.625rem;
+}
+
+/* Pill badges — status colors reused everywhere */
+.badge { border-radius: 999px; font-size: 0.75rem; font-weight: 600; padding: 0.25rem 0.7rem; display: inline-block; }
+.badge-success { background: var(--color-success-bg); color: var(--color-success); }
+.badge-warning { background: var(--color-warning-bg); color: var(--color-warning); }
+.badge-danger  { background: var(--color-danger-bg);  color: var(--color-danger); }
+.badge-info    { background: var(--color-info-bg);    color: var(--color-info); }
+.badge-neutral { background: #F2F4F7; color: var(--color-text-muted); }
+
+/* Table */
+.table-wrap { background: var(--color-card); border: 1px solid var(--color-border); border-radius: 1rem; overflow: hidden; }
+.table-wrap thead { background: #FAFBFD; border-bottom: 1px solid var(--color-border); }
+.table-wrap th { color: var(--color-text-muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 600; }
+.table-wrap tr { border-top: 1px solid var(--color-border); }
+.table-wrap tbody tr:hover { background: #FAFBFD; }
+
+/* KPI icon chip */
+.icon-chip { width: 2.5rem; height: 2.5rem; border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; }
