@@ -91,7 +91,7 @@ The application is designed to simplify banking operations for bank employees by
 
 ## 🔐 Configuration
 
-Sensitive credentials are managed through environment variables rather than hardcoding them in the source code.
+
 
 Required configuration includes:
 - MySQL database credentials.
@@ -99,7 +99,7 @@ Required configuration includes:
 - SMTP credentials.
 - Razorpay API credentials.
 
-Never commit your `.env` file or actual credentials to GitHub.
+
 
 ## 🎯 Project Objective
 
